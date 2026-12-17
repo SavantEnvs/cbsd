@@ -1,0 +1,4 @@
+rc=0
+lper_version="5"
+jname="jail1"
+host_hostname="jail1.my.domain"

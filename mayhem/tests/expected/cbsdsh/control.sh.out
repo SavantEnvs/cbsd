@@ -1,0 +1,12 @@
+f:one:2
+rc=3
+one
+two-or-three 2
+two-or-three 3
+w=alpha
+grouped
+and
+sub=4
+heredoc 3 beta
+literal $i
+rc=0

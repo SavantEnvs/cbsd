@@ -1,0 +1,7 @@
+alias-hi
+00042|ab  |ff
+a=first b=second third
+unset
+b val
+trapped
+rc=0

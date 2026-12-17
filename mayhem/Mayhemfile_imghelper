@@ -1,0 +1,8 @@
+project: savantenvs/cbsd
+target: imghelper
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/imghelper/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz/imghelper --start ___NCSTART_HEADER=1 --end ___NCSTOP_HEADER=1 --infile @@
+    timeout: 5

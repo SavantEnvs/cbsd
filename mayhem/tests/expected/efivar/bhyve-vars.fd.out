@@ -1,0 +1,5 @@
+BootCurrent: 0001
+BootOrder: 0001, 0000
++Boot0001* UEFI PXEv4 //
+ Boot0000* UiApp /File(\EFI\BOOT\BOOTX64.EFI)/
+rc=0

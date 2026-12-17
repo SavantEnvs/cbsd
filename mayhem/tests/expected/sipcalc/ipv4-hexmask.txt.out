@@ -1,0 +1,43 @@
+[Classful]
+Host address		- 172.16.5.4
+Host address (decimal)	- 2886731012
+Host address (hex)	- AC100504
+Network address		- 172.16.0.0
+Network class		- B
+Network mask		- 255.255.0.0
+Network mask (hex)	- FFFF0000
+Broadcast address	- 172.16.255.255
+
+_host_address="172.16.5.4"
+_host_address_decimal="2886731012"
+_host_address_hex="AC100504"
+_network_address="172.16.0.0"
+_network_mask="255.255.0.0"
+_network_mask_bits="16"
+_network_mask_hex="FFFF0000"
+_broadcast_address="172.16.255.255"
+_cisco_wildcard="0.0.255.255"
+_addresses_in_network="65536"
+_network_range_start="172.16.0.0"
+_network_range_end="172.16.255.255"
+_usable_range_start="172.16.0.1"
+_usable_range_end="172.16.255.254"
+[Classful bitmaps]
+Network address		- 10101100.00010000.00000000.00000000
+Network mask		- 11111111.11111111.00000000.00000000
+
+[CIDR bitmaps]
+Host address		- 10101100.00010000.00000101.00000100
+Network address		- 10101100.00010000.00000000.00000000
+Network mask		- 11111111.11111111.00000000.00000000
+Broadcast address	- 10101100.00010000.11111111.11111111
+Cisco wildcard		- 00000000.00000000.11111111.11111111
+Network range		- 10101100.00010000.00000000.00000000 -
+			  10101100.00010000.11111111.11111111
+Usable range		- 10101100.00010000.00000000.00000001 -
+			  10101100.00010000.11111111.11111110
+
+[Networks]
+Network			- 172.16.0.0      - 172.16.255.255 (current)
+
+rc=0

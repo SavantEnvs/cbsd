@@ -1,0 +1,8 @@
+project: savantenvs/cbsd
+target: updateconf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/updateconf/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz/updateconf @@
+    timeout: 5

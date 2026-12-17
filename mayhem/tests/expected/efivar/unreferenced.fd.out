@@ -1,0 +1,8 @@
+BootCurrent: 0000
+BootOrder: 0001
+ Boot0001* disk HD(2,GPT,c12a7328-f81f-11d2-ba4b-00a0c93ec93b,0x800,0x64000)/
+
+Unreferenced Variables:
+Boot0002  net /MAC(020000000009,0x1)/
+Boot0004* Shell Fv(7cb8bdc9-f7e0-45a9-b6e6-d2cbfc7e8b8b)/File(Shell.efi)/
+rc=0

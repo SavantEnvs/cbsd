@@ -1,0 +1,7 @@
+jname="fuzzjail"
+exec_poststart="echo a
+echo b"
+astart=1
+ip4_addr="DHCP 10.0.0.2"
+newkey="a b"
+rc=0

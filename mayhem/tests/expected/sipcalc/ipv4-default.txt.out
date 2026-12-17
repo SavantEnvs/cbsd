@@ -1,0 +1,43 @@
+[Classful]
+Host address		- 0.0.0.0
+Host address (decimal)	- 0
+Host address (hex)	- 0
+Network address		- 0.0.0.0
+Network class		- A
+Network mask		- 255.0.0.0
+Network mask (hex)	- FF000000
+Broadcast address	- 0.255.255.255
+
+_host_address="0.0.0.0"
+_host_address_decimal="0"
+_host_address_hex="0"
+_network_address="0.0.0.0"
+_network_mask="0.0.0.0"
+_network_mask_bits="0"
+_network_mask_hex="0"
+_broadcast_address="255.255.255.255"
+_cisco_wildcard="255.255.255.255"
+_addresses_in_network="4294967295"
+_network_range_start="0.0.0.0"
+_network_range_end="255.255.255.255"
+_usable_range_start="0.0.0.1"
+_usable_range_end="255.255.255.254"
+[Classful bitmaps]
+Network address		- 00000000.00000000.00000000.00000000
+Network mask		- 11111111.00000000.00000000.00000000
+
+[CIDR bitmaps]
+Host address		- 00000000.00000000.00000000.00000000
+Network address		- 00000000.00000000.00000000.00000000
+Network mask		- 00000000.00000000.00000000.00000000
+Broadcast address	- 11111111.11111111.11111111.11111111
+Cisco wildcard		- 11111111.11111111.11111111.11111111
+Network range		- 00000000.00000000.00000000.00000000 -
+			  11111111.11111111.11111111.11111111
+Usable range		- 00000000.00000000.00000000.00000001 -
+			  11111111.11111111.11111111.11111110
+
+[Networks]
+Network			- 0.0.0.0         - 255.255.255.255 (current)
+
+rc=0

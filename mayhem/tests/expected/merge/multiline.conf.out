@@ -1,0 +1,8 @@
+jname="jail2"
+
+exec_poststart="echo a
+
+astart=1
+
+ip4_addr="DHCP"
+rc=0

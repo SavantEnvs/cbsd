@@ -1,0 +1,18 @@
+_expanded_ipv6_address="2001:0db8:0000:0000:0000:0000:0000:0001"
+_compressed_ipv6_address="2001:db8::1"
+_subnet_ipv6_prefix="2001:db8:0:0:0:0:0:0/64"
+_address_ipv6_id="0:0:0:0:0:0:0:1/64"
+_prefix_ipv6_address="ffff:ffff:ffff:ffff:0:0:0:0"
+_prefix_ipv6_length="64"
+_address_ipv6_type="Aggregatable Global Unicast Addresses"
+_prefix_ipv6_range_start="2001:0db8:0000:0000:0000:0000:0000:0000"
+_prefix_ipv6_range_end="2001:0db8:0000:0000:ffff:ffff:ffff:ffff"
+[V4INV6]
+Expanded v4inv6 address	- 2001:0db8:0000:0000:0000:0000:0.0.0.1
+Compr. v4inv6 address	- 2001:db8::0.0.0.1
+
+[IPV6 DNS]
+Reverse DNS (ip6.arpa)	-
+1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.
+
+rc=0

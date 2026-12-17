@@ -1,0 +1,8 @@
+project: savantenvs/cbsd
+target: efivar
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/efivar/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz/efivar @@
+    timeout: 5

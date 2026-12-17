@@ -1,0 +1,8 @@
+project: savantenvs/cbsd
+target: dump-iscsi-discovery
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dump-iscsi-discovery/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz/dump_iscsi_discovery @@
+    timeout: 5

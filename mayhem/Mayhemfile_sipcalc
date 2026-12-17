@@ -1,0 +1,8 @@
+project: savantenvs/cbsd
+target: sipcalc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sipcalc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz/sipcalc @@
+    timeout: 5

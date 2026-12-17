@@ -1,0 +1,10 @@
+project: savantenvs/cbsd
+target: cbsdsh
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cbsdsh/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz/cbsdsh @@ -n
+    timeout: 5
+    env:
+      workdir: /nonexistent

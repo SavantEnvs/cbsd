@@ -1,0 +1,43 @@
+[Classful]
+Host address		- 10.0.0.1
+Host address (decimal)	- 167772161
+Host address (hex)	- A000001
+Network address		- 10.0.0.0
+Network class		- A
+Network mask		- 255.0.0.0
+Network mask (hex)	- FF000000
+Broadcast address	- 10.255.255.255
+
+_host_address="10.0.0.1"
+_host_address_decimal="167772161"
+_host_address_hex="A000001"
+_network_address="10.0.0.0"
+_network_mask="255.255.255.0"
+_network_mask_bits="24"
+_network_mask_hex="FFFFFF00"
+_broadcast_address="10.0.0.255"
+_cisco_wildcard="0.0.0.255"
+_addresses_in_network="256"
+_network_range_start="10.0.0.0"
+_network_range_end="10.0.0.255"
+_usable_range_start="10.0.0.1"
+_usable_range_end="10.0.0.254"
+[Classful bitmaps]
+Network address		- 00001010.00000000.00000000.00000000
+Network mask		- 11111111.00000000.00000000.00000000
+
+[CIDR bitmaps]
+Host address		- 00001010.00000000.00000000.00000001
+Network address		- 00001010.00000000.00000000.00000000
+Network mask		- 11111111.11111111.11111111.00000000
+Broadcast address	- 00001010.00000000.00000000.11111111
+Cisco wildcard		- 00000000.00000000.00000000.11111111
+Network range		- 00001010.00000000.00000000.00000000 -
+			  00001010.00000000.00000000.11111111
+Usable range		- 00001010.00000000.00000000.00000001 -
+			  00001010.00000000.00000000.11111110
+
+[Networks]
+Network			- 10.0.0.0        - 10.0.0.255 (current)
+
+rc=0

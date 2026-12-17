@@ -1,0 +1,8 @@
+jname="jail1"
+
+ip4_addr="10.0.0.1"
+
+host_hostname="jail1.my.domain"
+
+exec_start="/bin/sh /etc/rc"
+rc=0

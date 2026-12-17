@@ -1,0 +1,8 @@
+project: savantenvs/cbsd
+target: dump-cpu-topology
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dump-cpu-topology/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz/dump_cpu_topology @@
+    timeout: 5

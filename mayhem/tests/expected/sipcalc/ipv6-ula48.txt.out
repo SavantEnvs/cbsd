@@ -1,0 +1,18 @@
+_expanded_ipv6_address="fd00:0001:0000:0000:0000:0000:0000:0005"
+_compressed_ipv6_address="fd00:1::5"
+_subnet_ipv6_prefix="fd00:1:0:0:0:0:0:0/48"
+_address_ipv6_id="0:0:0:0:0:0:0:5/48"
+_prefix_ipv6_address="ffff:ffff:ffff:0:0:0:0:0"
+_prefix_ipv6_length="48"
+_address_ipv6_type="Unassigned"
+_prefix_ipv6_range_start="fd00:0001:0000:0000:0000:0000:0000:0000"
+_prefix_ipv6_range_end="fd00:0001:0000:ffff:ffff:ffff:ffff:ffff"
+[V4INV6]
+Expanded v4inv6 address	- fd00:0001:0000:0000:0000:0000:0.0.0.5
+Compr. v4inv6 address	- fd00:1::0.0.0.5
+
+[IPV6 DNS]
+Reverse DNS (ip6.arpa)	-
+5.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.d.f.ip6.arpa.
+
+rc=0
